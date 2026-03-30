@@ -5,7 +5,7 @@
   "description": "Packs CommonJs/AMD modules for the browser. Allows to split your codebase into multiple bundles, which can be loaded on demand. Support loaders to preprocess files, i.e. json, jsx, es7, css, less, ... and your custom stuff.",
   "license": "MIT",
   "dependencies": {
-    "@types/eslint-scope": "^3.7.0",
+    "@types/eslint-scope": "^9.1.0",
     "@types/estree": "^0.0.50",
     "@webassemblyjs/ast": "1.11.1",
     "@webassemblyjs/wasm-edit": "1.11.1",
@@ -16,7 +16,7 @@
     "chrome-trace-event": "^1.0.2",
     "enhanced-resolve": "^5.8.3",
     "es-module-lexer": "^0.9.0",
-    "eslint-scope": "5.1.1",
+    "eslint-scope": "9.1.2",
     "events": "^3.2.0",
     "glob-to-regexp": "^0.4.1",
     "graceful-fs": "^4.2.4",
